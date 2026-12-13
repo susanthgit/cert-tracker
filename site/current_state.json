@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T14:14:16Z",
+  "fetched_at": "2026-12-13T19:46:27Z",
   "exam_count": 62,
   "errors": [],
   "exams": [
@@ -22,7 +22,7 @@
       "replaces": "",
       "beta_since": "",
       "updated_at": "2026-11-30 22:40:00+00:00",
-      "git_commit_id": "7fcbbb5fd2071eea70ca0950d76ef292091bcba6",
+      "git_commit_id": "",
       "content_hash": "bc935e3224e1867c",
       "skills_date": "July 20, 2026",
       "skills_at_a_glance": [
@@ -148,7 +148,7 @@
       "replaces": "",
       "beta_since": "",
       "updated_at": "2026-11-30 22:40:00+00:00",
-      "git_commit_id": "7fcbbb5fd2071eea70ca0950d76ef292091bcba6",
+      "git_commit_id": "",
       "content_hash": "04485d1aeb4c794c",
       "skills_date": "April 17, 2026",
       "skills_at_a_glance": [
@@ -319,10 +319,10 @@
       "replacement": "",
       "replaces": "",
       "beta_since": "",
-      "updated_at": "2026-11-30 22:40:00+00:00",
+      "updated_at": "2026-12-11 21:46:00+00:00",
       "git_commit_id": "",
-      "content_hash": "9240af551cc8f7e9",
-      "skills_date": "April 17, 2026",
+      "content_hash": "fd1f4449fc1b65a7",
+      "skills_date": "January 12, 2027",
       "skills_at_a_glance": [
         {
           "area": "Migrate SAP workloads to Azure",
@@ -362,19 +362,19 @@
             "Design and implement a management hierarchy, including management groups, subscriptions, and resource groups",
             "Design Azure landing zones for SAP"
           ],
-          "Design and implement integration with SAP RISE": [
-            "Design networking for SAP RISE",
-            "Implement networking for SAP RISE",
-            "Design and implement Azure compute, network, and storage services with SAP RISE",
+          "Design and implement integration with RISE with SAP": [
+            "Design networking for RISE with SAP",
+            "Implement networking for RISE with SAP",
+            "Design and implement Azure compute, network, and storage services with RISE with SAP",
             "Design and implement integration of data management services such as data archiving",
-            "Design and implement integration of identity and security services with SAP RISE"
+            "Design and implement integration of identity and security services with RISE with SAP"
           ]
         },
         "Design and implement an infrastructure to support SAP workloads on Azure (25–30%)": {
           "Design and implement a compute solution for SAP workloads": [
             "Choose an SAP-certified Azure virtual machine for a given SAP workload",
             "Configure the Azure VM extension for SAP solutions",
-            "Deploy an operating system by using an Azure Marketplace image",
+            "Deploy an operating system by using a Microsoft Marketplace image",
             "Create a custom image and deploy it to an Azure virtual machine",
             "Automate a deployment of Azure virtual machines by using IaC, including Bicep and Azure Resource Manager (ARM) templates",
             "Automate a deployment by using the SAP Deployment Automation Framework",
@@ -627,7 +627,7 @@
       "replaces": "",
       "beta_since": "",
       "updated_at": "2026-11-30 22:40:00+00:00",
-      "git_commit_id": "7fcbbb5fd2071eea70ca0950d76ef292091bcba6",
+      "git_commit_id": "",
       "content_hash": "27f570b239502e53",
       "skills_date": "January 14, 2026",
       "skills_at_a_glance": [
@@ -745,7 +745,7 @@
       "replaces": "",
       "beta_since": "",
       "updated_at": "2026-11-30 22:40:00+00:00",
-      "git_commit_id": "7fcbbb5fd2071eea70ca0950d76ef292091bcba6",
+      "git_commit_id": "",
       "content_hash": "17efd80ffd2a02b3",
       "skills_date": "April 17, 2026",
       "skills_at_a_glance": [
@@ -872,7 +872,7 @@
       "replaces": "",
       "beta_since": "",
       "updated_at": "2026-11-30 22:40:00+00:00",
-      "git_commit_id": "7fcbbb5fd2071eea70ca0950d76ef292091bcba6",
+      "git_commit_id": "",
       "content_hash": "f9f8e40754f670b8",
       "skills_date": "July 27, 2026",
       "skills_at_a_glance": [
@@ -1375,7 +1375,7 @@
       "replaces": "",
       "beta_since": "",
       "updated_at": "2026-11-30 22:40:00+00:00",
-      "git_commit_id": "7fcbbb5fd2071eea70ca0950d76ef292091bcba6",
+      "git_commit_id": "",
       "content_hash": "bdd1fc320f8de68a",
       "skills_date": "July 27, 2026",
       "skills_at_a_glance": [
@@ -2009,7 +2009,7 @@
       "replaces": "AZ-800 + AZ-801",
       "beta_since": "",
       "updated_at": "2026-11-30 22:40:00+00:00",
-      "git_commit_id": "7fcbbb5fd2071eea70ca0950d76ef292091bcba6",
+      "git_commit_id": "",
       "content_hash": "9bd3ae6f121a5c77",
       "skills_date": null,
       "skills_at_a_glance": [
@@ -2644,7 +2644,7 @@
       "replaces": "AI-102",
       "beta_since": "",
       "updated_at": "2026-11-30 22:40:00+00:00",
-      "git_commit_id": "7fcbbb5fd2071eea70ca0950d76ef292091bcba6",
+      "git_commit_id": "",
       "content_hash": "21a24ec33c0344be",
       "skills_date": "April 16, 2026",
       "skills_at_a_glance": [
@@ -3041,7 +3041,7 @@
       "replaces": "",
       "beta_since": "",
       "updated_at": "2026-11-30 22:40:00+00:00",
-      "git_commit_id": "7fcbbb5fd2071eea70ca0950d76ef292091bcba6",
+      "git_commit_id": "",
       "content_hash": "a8083bf2eba6428b",
       "skills_date": "July 21, 2026",
       "skills_at_a_glance": [
@@ -3291,7 +3291,7 @@
       "replaces": "",
       "beta_since": "",
       "updated_at": "2026-11-30 22:40:00+00:00",
-      "git_commit_id": "7fcbbb5fd2071eea70ca0950d76ef292091bcba6",
+      "git_commit_id": "",
       "content_hash": "b20bbab1ce3ec20d",
       "skills_date": "October 27, 2026",
       "skills_at_a_glance": [
@@ -3603,7 +3603,7 @@
       "replaces": "",
       "beta_since": "",
       "updated_at": "2026-11-30 22:40:00+00:00",
-      "git_commit_id": "7fcbbb5fd2071eea70ca0950d76ef292091bcba6",
+      "git_commit_id": "",
       "content_hash": "f9ee6b7e2d47b4ad",
       "skills_date": "October 19, 2026",
       "skills_at_a_glance": [
@@ -3704,10 +3704,10 @@
       "replacement": "",
       "replaces": "",
       "beta_since": "",
-      "updated_at": "2026-11-30 22:40:00+00:00",
+      "updated_at": "2026-12-08 19:32:00+00:00",
       "git_commit_id": "",
-      "content_hash": "2474b2c5669d6190",
-      "skills_date": null,
+      "content_hash": "2f394af665fdec8f",
+      "skills_date": "October 19, 2026",
       "skills_at_a_glance": [
         {
           "area": "Implement and manage an analytics solution",
@@ -3723,13 +3723,12 @@
         }
       ],
       "skills_detailed": {
-        "Languages": {},
         "Implement and manage an analytics solution (30–35%)": {
           "Configure Microsoft Fabric workspace settings": [
             "Configure Spark workspace settings",
             "Configure domain workspace settings",
             "Configure OneLake workspace settings",
-            "Configure data workflow workspace settings"
+            "Configure Apache Airflow workspace settings"
           ],
           "Implement lifecycle management in Fabric": [
             "Configure version control",
@@ -3739,13 +3738,15 @@
           "Configure security and governance": [
             "Implement workspace-level access controls",
             "Implement item-level access controls",
-            "Implement row-level, column-level, object-level, and file-level access controls",
+            "Implement row-level, column-level, object-level, and folder/file-level access controls",
             "Implement dynamic data masking",
             "Apply sensitivity labels to items",
-            "Endorse items"
+            "Endorse items",
+            "Implement and use Microsoft Fabric audit logs",
+            "Configure and implement OneLake security"
           ],
           "Orchestrate processes": [
-            "Choose between a pipeline and a notebook",
+            "Choose between Dataflow gen 2, a pipeline and a notebook",
             "Design and implement schedules and event-based triggers",
             "Implement orchestration patterns with notebooks and pipelines, including parameters and dynamic expressions"
           ]
@@ -3758,8 +3759,8 @@
           ],
           "Ingest and transform batch data": [
             "Choose an appropriate data store",
-            "Choose between dataflows, notebooks, and T-SQL for data transformation",
-            "Create and manage shortcuts to data",
+            "Choose between Dataflows Gen2, notebooks, KQL, and T-SQL for data transformation",
+            "Create and manage OneLake shortcuts",
             "Implement mirroring",
             "Ingest data by using pipelines",
             "Transform data by using PySpark, SQL, and KQL",
@@ -3769,7 +3770,9 @@
           ],
           "Ingest and transform streaming data": [
             "Choose an appropriate streaming engine",
-            "Process data by using eventstreams",
+            "Choose between native tables and OneLake shortcuts in Real-Time Intelligence",
+            "Choose between Query acceleration for OneLake shortcuts and standard OneLake shortcuts in Real-Time Intelligence",
+            "Process data by using Eventstream",
             "Process data by using Spark structured streaming",
             "Process data by using KQL",
             "Create windowing functions"
@@ -3784,17 +3787,18 @@
           ],
           "Identify and resolve errors": [
             "Identify and resolve pipeline errors",
-            "Identify and resolve dataflow errors",
+            "Identify and resolve Dataflow Gen2 errors",
             "Identify and resolve notebook errors",
-            "Identify and resolve eventhouse errors",
-            "Identify and resolve eventstream errors",
-            "Identify and resolve T-SQL errors"
+            "Identify and resolve Eventhouse errors",
+            "Identify and resolve Eventstream errors",
+            "Identify and resolve T-SQL errors",
+            "Identify and resolve OneLake shortcut errors"
           ],
           "Optimize performance": [
-            "Optimize a lakehouse table",
+            "Optimize a Lakehouse table",
             "Optimize a pipeline",
             "Optimize a data warehouse",
-            "Optimize eventstreams and eventhouses",
+            "Optimize Eventstream and Eventhouse",
             "Optimize Spark performance",
             "Optimize query performance"
           ]
@@ -4121,7 +4125,7 @@
       "replaces": "",
       "beta_since": "",
       "updated_at": "2026-11-30 22:40:00+00:00",
-      "git_commit_id": "7fcbbb5fd2071eea70ca0950d76ef292091bcba6",
+      "git_commit_id": "",
       "content_hash": "4a0c8abdc9ab6539",
       "skills_date": "October 21, 2026",
       "skills_at_a_glance": [
@@ -4425,7 +4429,7 @@
       "replaces": "",
       "beta_since": "",
       "updated_at": "2026-11-30 22:40:00+00:00",
-      "git_commit_id": "7fcbbb5fd2071eea70ca0950d76ef292091bcba6",
+      "git_commit_id": "",
       "content_hash": "feafffd3556c0d28",
       "skills_date": "October 21, 2026",
       "skills_at_a_glance": [
@@ -4545,7 +4549,7 @@
       "replaces": "",
       "beta_since": "",
       "updated_at": "2026-11-30 22:40:00+00:00",
-      "git_commit_id": "7fcbbb5fd2071eea70ca0950d76ef292091bcba6",
+      "git_commit_id": "",
       "content_hash": "fd1b9e4e2d59df16",
       "skills_date": "October 28, 2026",
       "skills_at_a_glance": [
@@ -5957,7 +5961,7 @@
       "replaces": "",
       "beta_since": "",
       "updated_at": "2026-11-30 22:40:00+00:00",
-      "git_commit_id": "7fcbbb5fd2071eea70ca0950d76ef292091bcba6",
+      "git_commit_id": "",
       "content_hash": "d80a0a80c71235b4",
       "skills_date": "October 27, 2026",
       "skills_at_a_glance": [
@@ -6124,10 +6128,10 @@
       "replacement": "",
       "replaces": "",
       "beta_since": "",
-      "updated_at": "2026-11-30 22:40:00+00:00",
-      "git_commit_id": "7fcbbb5fd2071eea70ca0950d76ef292091bcba6",
-      "content_hash": "416ca8e63b5891d5",
-      "skills_date": "July 24, 2026",
+      "updated_at": "2026-12-08 19:32:00+00:00",
+      "git_commit_id": "",
+      "content_hash": "5efb92000ef96784",
+      "skills_date": "December 18, 2026",
       "skills_at_a_glance": [
         {
           "area": "Describe the business value of Microsoft Power Platform",
@@ -6158,7 +6162,7 @@
             "Describe the value of Microsoft Dataverse to organize business data",
             "Describe the value of connectors to integrate services and data for apps and flows",
             "Describe the value of Microsoft Power Pages to build websites",
-            "Describe the value of generative AI features in Microsoft Power Platform",
+            "Describe the value of Copilot and generative AI features in Microsoft Power Platform",
             "Describe the value of Copilot Studio to create agents"
           ]
         },
@@ -6175,20 +6179,20 @@
             "Describe the Microsoft Power Platform security model",
             "Describe how Microsoft Power Platform supports data privacy and accessibility guidelines",
             "Describe the monitoring and analytics capabilities of the Microsoft Power Platform",
-            "Describe application lifecycle management (ALM) with Microsoft Power Platform pipelines"
+            "Describe application lifecycle management (ALM) with pipelines in Microsoft Power Platform"
           ]
         },
         "Demonstrate the capabilities of Power Apps (20–25%)": {
           "Describe Power Apps capabilities and use cases": [
             "Describe use cases for and capabilities of canvas apps",
             "Describe use cases for and capabilities of model-driven apps",
-            "Describe use cases for and capabilities of Plan designer",
+            "Describe use cases for and capabilities of plan agents",
             "Describe use cases for and capabilities of code apps"
           ],
           "Describe how to build basic apps by using Power Apps": [
             "Describe how to use AI to create a canvas app",
             "Describe how to use AI to create a model-driven app",
-            "Describe creating AI-powered apps by using the vibe experience"
+            "Describe creating AI-powered apps by using the new vibe experience"
           ]
         },
         "Demonstrate the capabilities of Power Automate (20–25%)": {
@@ -6205,15 +6209,13 @@
         "Describe features and capabilities of agents in Microsoft Copilot Studio (20–25%)": {
           "Describe how to build agents in Copilot Studio": [
             "Describe use cases for agents",
-            "Describe how to build agent conversation paths by using topics",
             "Describe how to use knowledge sources in agents",
-            "Describe how tools, including MCP servers and agent flows, are used in agents",
+            "Describe how tools, including MCP servers, are used in agents",
             "Describe how to publish agents by using channels"
           ],
           "Describe how to manage agents in Copilot Studio": [
-            "Describe use cases and capabilities for Microsoft Agent 365",
             "Describe how to monitor Copilot Studio agent usage and adoption",
-            "Describe agent evaluations"
+            "Describe agent evaluation"
           ]
         }
       },
@@ -6239,7 +6241,7 @@
       "replaces": "",
       "beta_since": "",
       "updated_at": "2026-11-30 22:40:00+00:00",
-      "git_commit_id": "7fcbbb5fd2071eea70ca0950d76ef292091bcba6",
+      "git_commit_id": "",
       "content_hash": "50b50525eb1b69fd",
       "skills_date": "December 26, 2024",
       "skills_at_a_glance": [
@@ -7818,7 +7820,7 @@
       "replaces": "",
       "beta_since": "",
       "updated_at": "2026-11-30 22:40:00+00:00",
-      "git_commit_id": "7fcbbb5fd2071eea70ca0950d76ef292091bcba6",
+      "git_commit_id": "",
       "content_hash": "3e2faf7ddd8c3bd9",
       "skills_date": "March 11, 2026",
       "skills_at_a_glance": [
@@ -8138,14 +8140,14 @@
       "replacement": "",
       "replaces": "",
       "beta_since": "",
-      "updated_at": "2026-11-30 22:40:00+00:00",
+      "updated_at": "2026-12-07 17:41:00+00:00",
       "git_commit_id": "",
-      "content_hash": "19f6c0cc9f5c5279",
-      "skills_date": "July 25, 2025",
+      "content_hash": "98ee4c8414658b56",
+      "skills_date": "August 18, 2026",
       "skills_at_a_glance": [
         {
           "area": "Implement financial management",
-          "weight": "40-45%"
+          "weight": "35-40%"
         },
         {
           "area": "Implement accounts receivable, credit, collections, and subscription billing",
@@ -8165,30 +8167,32 @@
         }
       ],
       "skills_detailed": {
-        "Implement financial management (40–45%)": {
-          "Design and configure the chart of accounts": [
+        "Implement financial management (35–40%)": {
+          "Design and configure the chart of accounts and financial dimensions": [
             "Design and configure financial dimensions",
             "Design and configure the chart of accounts and main accounts",
-            "Configure main accounts categories, ledger account aliases, and balance control accounts",
+            "Configure main account categories, ledger account aliases, and balance control accounts",
             "Configure legal entity overrides for financial dimensions and main accounts",
             "Configure and manage account structures and advanced rules",
-            "Design and configure financial tags"
+            "Design and configure financial tags",
+            "Configure derived dimensions and financial dimension default templates"
           ],
           "Configure ledgers and currencies": [
             "Configure currency exchange types and rates",
             "Configure a currency revaluation posting profile",
-            "Configure accounting and reporting currencies"
+            "Configure accounting and reporting currencies",
+            "Configure ledger calendar and fiscal calendar",
+            "Configure posting layers for ledger transactions",
+            "Configure and process ledger allocation rules"
           ],
           "Implement and manage journals": [
             "Configure journal names and vouchers",
             "Configure journal controls and posting restriction rules",
-            "Implement journal approvals, including workflows",
-            "Configure and use periodic journals",
+            "Configure and process periodic journals",
             "Configure intercompany accounting",
-            "Create templates to edit journals in Microsoft Excel",
+            "Create and modify templates to edit journals in Microsoft Excel",
             "Reverse financial transaction entries",
-            "Configure default descriptions",
-            "Create and use journal entries, including validation and posting manually and by using Microsoft Excel",
+            "Create, validate, and post journal entries manually and by using Microsoft Excel",
             "Configure batch processing of journals"
           ],
           "Implement and manage cash and bank": [
@@ -8203,85 +8207,71 @@
           ],
           "Perform periodic processes": [
             "Design and configure periodic closing processes and end-of-year processes, including main accounts, reports, and templates",
-            "Perform financial consolidation and elimination processes by using Consolidation online",
-            "Create and manage financial reports, including modifying row, column, and report definitions, and reporting trees",
+            "Perform financial consolidation and elimination processes",
             "Design and configure financial period workspaces and closing schedules",
             "Design and configure legal entity for consolidation and elimination by using Consolidation online",
-            "Design consolidation and elimination by using financial reports",
-            "Configure and process ledger settlements",
-            "Perform general ledger foreign currency revaluation",
-            "Manage the ledger calendar"
+            "Configure and process ledger settlements"
           ],
           "Configure, collect, and report taxes": [
-            "Configure tax groups, tax codes, settlement periods, and authorities",
+            "Configure sales tax groups, item sales tax groups, tax codes, settlement periods, authorities, and tax exemptions",
             "Configure tax ledger posting groups",
             "Settle and post sales tax",
             "Configure withholding tax groups, tax codes, and authorities",
             "Calculate and adjust sales tax"
-          ],
-          "Implement cost management": [
-            "Configure cost groups",
-            "Configure inventory costing versions",
-            "Differentiate between inventory costing methodologies",
-            "Configure item model groups",
-            "Configure item groups and inventory posting profiles",
-            "Perform inventory recalculation, closing, and adjustment processes"
           ]
         },
         "Implement accounts receivable, credit, collections, and subscription billing (15–20%)": {
           "Implement and manage accounts receivable": [
             "Configure customers and customer groups, including configuring shared customers",
             "Configure and process free text invoices, including recurring free text invoices",
-            "Process sales order invoices and credit memos",
+            "Process sales order invoices and credit memos, including prepayments",
             "Configure customer payment methods",
             "Configure accounts receivable charges and apply changes to an invoice",
-            "Manage customer holds",
             "Configure customer posting profiles",
             "Process customer payments",
-            "Configure customer change approvals",
             "Perform accounts receivable foreign currency revaluation",
-            "Configure and use billing classification",
-            "Configure batch processing of free text and sales order invoicing",
-            "Configure bank accounts for customers"
+            "Configure billing classification",
+            "Configure bank accounts for customers",
+            "Process intercompany invoices"
           ],
           "Manage credit and collections": [
             "Configure credit management processes",
             "Configure collections management processes, including collection activities",
             "Manage delinquent customers",
-            "Prepare and send customer account statements",
             "Configure and process collection letters",
             "Configure aging definitions and process aged balances",
             "Process and manage credit holds",
-            "Configure and use customer write-offs",
+            "Configure and process customer write-offs",
             "Configure and process interest notes"
           ],
           "Configure and manage subscription billing": [
             "Generate sales documents by using billing schedules",
             "Manage billing schedules, including price update and hold termination",
             "Configure contract billing, including billing schedule group, item group, and milestone setup",
-            "Configure and use revenue deferrals and recognition, including for charges, deferral defaults, and items deferred by default",
-            "Configure and use expense deferrals and recognition",
-            "Process and manage revenue and expense recognition schedules"
+            "Configure and process revenue deferrals and recognition, including charges",
+            "Configure and process expense deferrals and recognition",
+            "Process and manage revenue and expense recognition schedules",
+            "Configure deferral defaults and items deferred by default"
           ]
         },
         "Implement and manage accounts payable and expenses (10–15%)": {
           "Implement and manage accounts payable": [
             "Configure invoice validation policies and invoice matching setup",
             "Configure vendor groups, vendors, and vendor posting profiles, including configuring shared vendors",
-            "Process purchase order invoices and credit memos, including prepayments",
+            "Process invoices and credit memos, with and without associated purchase orders, including prepayments",
+            "Process intercompany vendor invoices",
             "Configure vendor payment methods",
             "Configure accounts payable charges, and apply changes to an invoice",
-            "Configure bank accounts and bank account approvals for vendors",
-            "Configure vendor change approvals",
+            "Configure vendor bank accounts",
             "Perform accounts payable foreign currency revaluation",
-            "Configure vendor invoice automation",
-            "Process the vendor invoice journal including voyage cost",
-            "Configure and use recurring vendor invoices",
-            "Process and generate vendor payments, centralized payments, and prepayments"
+            "Process the vendor invoice journal",
+            "Configure and process recurring vendor invoices",
+            "Process and generate vendor payments, centralized payments, and prepayments",
+            "Process intercompany vendor invoices"
           ],
-          "Configure and use expense management": [
+          "Configure expense management": [
             "Configure expense management including categories, per diem options, mileage expenses, intercompany expenses, and personal expenses",
-            "Create and manage expense reports"
+            "Create and manage expense reports, including expense report policies"
           ]
         },
         "Manage budgeting (10–15%)": {
@@ -8292,15 +8282,18 @@
           ],
           "Configure and manage budget controls": [
             "Configure budget controls including budget parameters, budget fund availability options, budget control rules and groups, and over-budget permissions",
-            "Activate or deactivate budget control configurations"
+            "Validate budget control on transactions"
+          ],
+          "Configure and manage budget planning": [
+            "Create and manage budget plans, including scenarios and allocations",
+            "Configure budget planning process, including organization hierarchy"
           ]
         },
         "Manage fixed assets (10–15%)": {
           "Implement and manage fixed assets": [
             "Create and manage fixed asset groups and other fixed asset attributes",
             "Configure fixed asset posting profiles",
-            "Configure fixed asset parameters",
-            "Configure fixed asset books",
+            "Configure fixed asset books, including derived books",
             "Configure depreciation profiles",
             "Create and manage fixed assets",
             "Configure mapping for fixed asset groups and books"
@@ -8309,10 +8302,8 @@
             "Process fixed asset disposal (sales) by using free text invoices",
             "Process fixed asset acquisitions by using purchase orders, journals, inventory journals, and projects",
             "Create fixed asset budgets and transfer the budgets to the budgeting module",
-            "Process fixed asset depreciation",
-            "Process fixed asset disposals and other transactions by using the fixed asset journal",
-            "Process fixed asset split, reclassification, and transfer",
-            "Process acquisition and depreciation for derived books"
+            "Process fixed asset depreciation, including multi-company",
+            "Process fixed asset split, reclassification, transfer, disposals and other transactions by using the fixed asset journal"
           ]
         }
       },
@@ -8721,7 +8712,7 @@
       "replacement": "",
       "replaces": "",
       "beta_since": "",
-      "updated_at": "2026-11-30 22:40:00+00:00",
+      "updated_at": "2026-12-08 19:32:00+00:00",
       "git_commit_id": "",
       "content_hash": "3b9dad6dca7a7f26",
       "skills_date": "December 18, 2026",
