@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T19:46:27Z",
+  "fetched_at": "2026-12-20T10:38:35Z",
   "exam_count": 62,
   "errors": [],
   "exams": [
@@ -3040,10 +3040,10 @@
       "replacement": "",
       "replaces": "",
       "beta_since": "",
-      "updated_at": "2026-11-30 22:40:00+00:00",
+      "updated_at": "2026-12-16 16:11:00+00:00",
       "git_commit_id": "",
       "content_hash": "a8083bf2eba6428b",
-      "skills_date": "July 21, 2026",
+      "skills_date": "January 15, 2027",
       "skills_at_a_glance": [
         {
           "area": "Describe core data concepts",
@@ -3825,10 +3825,10 @@
       "replaces": "",
       "replacement": "",
       "retirement_date": "",
-      "updated_at": "2026-11-30 22:40:00+00:00",
+      "updated_at": "2026-12-15 21:17:00+00:00",
       "git_commit_id": "",
-      "content_hash": "11f4f9593a99c8cf",
-      "skills_date": "March 11, 2026",
+      "content_hash": "3de70a2f0a70b6db",
+      "skills_date": "January 14, 2027",
       "skills_at_a_glance": [
         {
           "area": "Set up and configure an Azure Databricks environment",
@@ -3864,7 +3864,7 @@
             "Create tables, views, and materialized views",
             "Implement a foreign catalog by configuring connections",
             "Implement data definition language (DDL) operations on managed and external tables",
-            "Configure AI/BI Genie instructions for data discovery"
+            "Configure Genie One instructions for data discovery"
           ]
         },
         "Secure and govern Unity Catalog objects (15–20%)": {
@@ -3895,8 +3895,8 @@
             "Choose a slowly changing dimension (SCD) type",
             "Choose granularity on a column or table based on requirements",
             "Design and implement a temporal (history) table to record changes over time",
-            "Design and implement a clustering strategy, including liquid clustering, Z-ordering, and deletion vectors",
-            "Choose between managed and unmanaged tables"
+            "Design and implement a clustering strategy, including liquid clustering and Z-ordering",
+            "Choose between managed and external tables"
           ],
           "Ingest data into Unity Catalog": [
             "Ingest data by using Lakeflow Connect, including batch and streaming",
@@ -3943,8 +3943,8 @@
             "Apply version control best practices using Git",
             "Manage branching, pull requests, and conflict resolution",
             "Implement a testing strategy, including unit tests, integration tests, end-to-end tests, and user acceptance testing (UAT)",
-            "Configure and package Databricks Asset Bundles",
-            "Deploy a bundle by using the Azure Databricks command-line interface (CLI)",
+            "Configure and package Declarative Automation Bundles",
+            "Deploy a bundle by using the Databricks CLI",
             "Deploy a bundle by using REST APIs"
           ],
           "Monitor, troubleshoot, and optimize workloads in Azure Databricks": [
@@ -3980,10 +3980,10 @@
       "replaces": "",
       "replacement": "",
       "retirement_date": "",
-      "updated_at": "2026-11-30 22:40:00+00:00",
+      "updated_at": "2026-12-15 21:17:00+00:00",
       "git_commit_id": "",
-      "content_hash": "60149a8ff986af0b",
-      "skills_date": "March 12, 2026",
+      "content_hash": "5d59aeecb1350cec",
+      "skills_date": "January 14, 2027",
       "skills_at_a_glance": [
         {
           "area": "Design and develop database solutions",
@@ -4001,7 +4001,7 @@
       "skills_detailed": {
         "Design and develop database solutions (35–40%)": {
           "Design and implement database objects": [
-            "Design and implement tables, including data types, size, columns, indexes, and column store indexes",
+            "Design and implement tables, including data types, size, columns, indexes, and columnstore indexes",
             "Design and implement specialized tables, including in-memory, temporal, external, ledger, and graph",
             "Design and implement JSON columns and indexes",
             "Design and implement database constraints, including PRIMARY KEY, FOREIGN KEY, UNIQUE, CHECK, and DEFAULT",
@@ -4027,7 +4027,7 @@
           ],
           "Design and implement SQL solutions by using AI-assisted tools": [
             "Interpret security impact of using AI-assisted tools",
-            "Enable GitHub Copilot and Microsoft Copilot in Fabric",
+            "Enable GitHub Copilot and Copilot in Fabric",
             "Configure model and Model Context Protocol (MCP) tool options in a GitHub Copilot or Copilot in Fabric chat session",
             "Create and configure GitHub Copilot instruction files",
             "Connect to MCP server endpoints, including Microsoft SQL Server and Fabric lakehouse"
@@ -4075,7 +4075,7 @@
           "Design and implement models and embeddings": [
             "Evaluate external models, including multimodal, multilanguage, sizes, and structured output",
             "Create and manage external models",
-            "Choose an embedding maintenance method, including table triggers, Change Tracking, Azure Functions with SQL trigger binding, Azure Logic Apps, CDC, CES, and Microsoft Foundry",
+            "Choose an embedding maintenance method, including table triggers, Change Tracking, Azure Functions with SQL trigger binding, Azure Logic Apps, CDC, and Microsoft Foundry",
             "Identify which columns to include in embeddings",
             "Design and implement chunks for embeddings",
             "Generate embeddings"
@@ -4085,7 +4085,7 @@
             "Implement full-text search",
             "Design for vector data, including vector data type, vector indexes, and size",
             "Identify when to use vector-related types and functions for semantic searching, including VECTOR\\_NORMALIZE, VECTOR\\_DISTANCE, VECTORPROPERTY, and VECTOR\\_SEARCH",
-            "Choose between using ANN and ENN for vector search",
+            "Choose between using ANN and KNN for vector search",
             "Evaluate vector index types and metrics",
             "Implement vector search",
             "Implement hybrid search",
