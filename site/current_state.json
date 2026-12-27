@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T10:38:35Z",
+  "fetched_at": "2026-12-27T11:39:16Z",
   "exam_count": 62,
   "errors": [],
   "exams": [
@@ -4428,10 +4428,10 @@
       "replacement": "",
       "replaces": "",
       "beta_since": "",
-      "updated_at": "2026-11-30 22:40:00+00:00",
+      "updated_at": "2026-12-22 00:19:00+00:00",
       "git_commit_id": "",
-      "content_hash": "feafffd3556c0d28",
-      "skills_date": "October 21, 2026",
+      "content_hash": "700fe402ab23769e",
+      "skills_date": "January 19, 2027",
       "skills_at_a_glance": [
         {
           "area": "Manage a security operations environment",
@@ -4449,8 +4449,8 @@
       "skills_detailed": {
         "Manage a security operations environment (40–45%)": {
           "Configure automation for Microsoft Defender XDR and Microsoft Sentinel": [
-            "Configure email notifications in Microsoft Defender XDR, including incidents, actions, and threat analytics",
-            "Configure alert notifications in Microsoft Defender XDR, including tuning, suppression, and correlation",
+            "Configure email notifications in Microsoft Defender XDR, including incidents, actions, and Threat intelligence",
+            "Configure alerts in Microsoft Defender XDR, including tuning, suppression, and correlation",
             "Configure Microsoft Defender for Endpoint advanced features",
             "Configure rules settings in Microsoft Defender for Endpoint",
             "Configure custom data collection in Microsoft Defender for Endpoint",
@@ -4514,9 +4514,9 @@
             "Identify the appropriate table to use in a KQL query",
             "Identify threats by using Kusto Query Language (KQL)",
             "Create Advanced Hunting queries",
-            "Interpret threat analytics in Microsoft Defender XDR",
+            "Interpret Threat intelligence in Microsoft Defender XDR",
             "Create hunting graphs, including blast radius",
-            "Analyze relationships between entities by using Sentinel Graph"
+            "Analyze relationships between entities by using Microsoft Sentinel graph"
           ],
           "Detect threats by using the Microsoft Sentinel platform": [
             "Create and monitor hunting queries",
@@ -8522,7 +8522,7 @@
       "replacement": "",
       "replaces": "",
       "beta_since": "",
-      "updated_at": "2026-11-30 22:40:00+00:00",
+      "updated_at": "2026-12-22 00:19:00+00:00",
       "git_commit_id": "",
       "content_hash": "f7f9bf82e522f36b",
       "skills_date": "December 18, 2026",
@@ -9749,7 +9749,7 @@
       "replaces": "",
       "replacement": "",
       "retirement_date": "",
-      "updated_at": "2026-11-30 22:40:00+00:00",
+      "updated_at": "2026-12-22 23:32:00+00:00",
       "git_commit_id": "",
       "content_hash": "9e50a6b398980d62",
       "skills_date": "December 18, 2026",
